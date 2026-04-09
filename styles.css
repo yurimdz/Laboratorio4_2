@@ -57,17 +57,19 @@ body {
 /* MOBILE */
 /* ---------------- */
 
-/* orden móvil */
 .article {
     order: 1;
+    flex: 3;  
 }
 
 .nav {
     order: 2;
+    flex: 1;  
 }
 
 .aside {
     order: 3;
+    flex: 1; 
 }
 
 /* ---------------- */
